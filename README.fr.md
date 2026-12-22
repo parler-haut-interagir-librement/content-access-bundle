@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=a52ccb53816e93db602a5d9523def1f40d3ed518f3d895df8ac0f9c2903f0d79 -->
+<!-- phil-dev source-sha256=f097a2acb71882ce003621d472792b170c3015bc5092e08bea4bf78fc6a42b9f -->
 # phil/content-access-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/content-access-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/content-access-bundle)
 
 **Décidez, dans une application Symfony, qui lit chaque contenu — selon la personne connectée, ses droits et les faits
 de l'application — et n'envoyez jamais la partie réservée à qui ne peut pas la lire.**
@@ -73,7 +75,7 @@ public function show(Episode $episode): Response
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente, Symfony 8.2 avec FrameworkBundle, et phil/content-access. SecurityBundle donne le
+PHP 8.5 ou une version plus récente, Symfony 8.2.2 avec FrameworkBundle, et phil/content-access. SecurityBundle donne le
 visiteur connecté, TwigBundle les fonctions, la Console la commande ; chacun est facultatif.
 
 ## Contribuer

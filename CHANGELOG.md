@@ -6,6 +6,19 @@ All notable changes to `phil/content-access-bundle` will be documented in this f
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-22
+
+### Changed
+
+- The development requirements take `phil/commerce-subscription-bundle` 0.4, the minor version released with it, and no
+  earlier one.
+
+### Security
+
+- Refuses `twig/twig` before 3.32.1 when installed: the security release of Twig of 2026-12-21 fixes the advisories on
+  the earlier versions, which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`,
+  `CVE-2026-156285` and `CVE-2026-156286`.
+
 ## 0.1.1-alpha - 2026-12-16
 
 ### Changed

@@ -1,5 +1,7 @@
 # phil/content-access-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/content-access-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/content-access-bundle)
+
 **Decide in a Symfony application who reads each content — from the person signed in, their grants and the
 application's facts — and never send the reserved part to whoever may not read it.**
 
@@ -68,8 +70,8 @@ public function show(Episode $episode): Response
 
 ## Requirements
 
-PHP 8.5 or later, Symfony 8.2 with FrameworkBundle, and phil/content-access. SecurityBundle gives the viewer signed in,
-TwigBundle the functions, the Console the command; each is optional.
+PHP 8.5 or later, Symfony 8.2.2 with FrameworkBundle, and phil/content-access. SecurityBundle gives the viewer signed
+in, TwigBundle the functions, the Console the command; each is optional.
 
 ## Contributing
 
