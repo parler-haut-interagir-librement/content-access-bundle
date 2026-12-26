@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=1eea5610269f264106e6f041164004434ea5c5d814ce4792773ed4bc26767d44 -->
+<!-- phil-dev source-sha256=6d0e0caa57039e1f0c2a27b8a84243769df4fb8e1c58da9f67375ad9cf130f8a -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/content-access-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-26
+
+### Sécurité
+
+- Refuse `phil/commerce-subscription-bundle` avant la 0.5.0-alpha quand il est installé : les versions antérieures
+  passaient un cadeau de plusieurs périodes à un palier supérieur pour le prix d'une seule.
 
 ## 0.1.2-alpha - 2026-12-22
 
