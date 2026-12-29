@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=6d0e0caa57039e1f0c2a27b8a84243769df4fb8e1c58da9f67375ad9cf130f8a -->
+<!-- phil-dev source-sha256=e4ea18f4618c9d0a0163affff7c030376f6ec89d66da8dd1fefc4c058025f123 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `phil/content-access-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-29
+
+### Corrigé
+
+- La documentation dit que `for_days` ne se ferme jamais pour une fonctionnalité donnée par un abonnement.
+
+### Sécurité
+
+- Refuse `phil/commerce-subscription-bundle` avant la 0.6 : sur MySQL et MariaDB, l'abonnement de `Ann` était trouvé
+  pour `ann`. Exécutez sa migration sur MySQL et MariaDB.
 
 ## 0.1.3-alpha - 2026-12-26
 
